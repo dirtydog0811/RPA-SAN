@@ -1,0 +1,18 @@
+{
+    "mil_model_type": "clam",
+    "mil_checkpoint": "./MIL-baseline/checkpoints/clam_best.pth",
+    "data_dir": "./Camelyon16_simclrfeats",
+    "output_dir": "./weakly_supervised_output",
+    "device": "cuda",
+    "top_k_ratio": 0.3,
+    "run_ins_training": true,
+    "ins_config": {
+        "epochs": 150,
+        "batch_size": 64,
+        "lr": 0.01,
+        "low_dim": 128,
+        "loss_weight": 0.5,
+        "prot_start": 20,
+        "gpu": 0
+    }
+}
